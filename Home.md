@@ -33,6 +33,7 @@
 - **Работа с базами данных:** duckdb, DBI
 - **Визуализация**: ggplot2, plotly, heatmaps
 - **ML**: PCA
+- **AI-модель:** YandexGPT (через Yandex Cloud)
 - **Интеграции**: GitHub API v3
 
 ## Архитектура решения
