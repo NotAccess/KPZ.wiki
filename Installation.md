@@ -9,7 +9,7 @@
   install.packages(c("shiny", "httr", "dplyr", "purrr", "DT", "shinycssloaders", "plotly", "ggplot2", "tidyr", "fastDummies", "shinyjs", "shinyBS", "duckdb", "DBI", "litedown", "markdown", "stringr", "jsonlite", "tools", "lubridate"))
   ```
 
-## Инструкция:
+## Инструкция
 1. Склонируйте репозиторий:
    ```bash
    git clone https://github.com/NotAccess/KPZ
@@ -47,6 +47,18 @@
 > - Все переменные из `.Renviron` должны быть указаны БЕЗ пробелов вокруг `=`
 > - Файл `.Renviron` должен находиться в корне проекта
 > - После изменения переменных всегда перезагружайте R сессию!
+
+4. Запустите приложение
+   * Запуск через консоль:
+   ```bash
+     shiny::runApp()
+   ```
+   * Запуск через RStudio:
+       1. Откройте склонироавнный репозиторий в RStudio
+       2. Откройте файл app.R
+       3. Запустите файл app.R с помощью кнопки в правом верхнем углу Run 
+       
+   ![](img/run.png)
 
 ## Пример использования
 1. Введите логин пользователя GitHub (например, "torvalds")
